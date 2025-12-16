@@ -8,7 +8,7 @@
 
 <body>
     <header>
-        <h2>フォーム入力</h2>
+        <h1>フォーム入力</h1>
     </header>
     <main>
        <form action="/conform.php" method="post">
