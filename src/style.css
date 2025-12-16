@@ -1,0 +1,46 @@
+body {
+    font-family: "Yu Gothic", "Helvetica", "sana-serif";
+    background-color: 	#C0C0C0;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    width: 1200px;
+    height: 700px;
+}
+
+header {
+    width: 1200px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 35px;
+}
+
+main {
+    margin: 0;
+    padding: 0;
+}
+
+form {
+    background-color: #fff;
+    padding: 20px 20px 30px 50px;
+    margin: 0 auto;
+    width: 500px;
+    box-shadow: 0 5px 5px 0 #A7A7A7;
+    border-radius: 3px;
+}
+
+input {
+    width: 450px;
+}
+
+button {
+    background-color: #268FDA;
+    color: #fff;
+    border: none;
+    border-radius: 3px;
+    padding: 5px 10px;
+    margin: 10px 0 0 0;
+}
