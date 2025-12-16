@@ -19,7 +19,7 @@
     $gender = $_POST["gender"] ?? '';
     
 
-    if(!preg_match("'/^[a-zA-Zぁ-んァ-ヶー一-龠\s]+$/u'",$name)){
+    if(!preg_match('/^[a-zA-Zぁ-んァ-ヶー一-龠\s]+$/u',$name)){
         echo "<p>名前はひらがな、カタカナ、漢字、英字のみ使用できます。</p>";
     }elseif(!is_numeric($age) || $age < 0 || $age > 150){
         echo "<p>>年齢は0から150の間で入力してください。</p>";
@@ -27,7 +27,7 @@
         echo "<p>電話番号は半角数字とハイフンのみ使用できます。</p>";
     }elseif(!filter_var($email, FILTER_VALIDATE_EMAIL)){
         echo "<p>メールアドレスの形式が正しくありません。</p>";
-    }elseif(!preg_match ("'/^[a-zA-Zぁ-んァ-ヶー一-龠\s]+$/u'",$address)){
+    }elseif(!preg_match ('/^[a-zA-Zぁ-んァ-ヶー一-龠\s]+$/u',$address)){
         echo "<p>>住所はひらがな、カタカナ、漢字、英字のみ使用できます。</p>";
     }else{
         //入力画面の表示
