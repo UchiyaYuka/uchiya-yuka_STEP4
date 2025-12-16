@@ -32,7 +32,7 @@
     }else{
         //入力画面の表示
         echo"<p>名前:".htmlspecialchars($name,ENT_QUOTES,'UTF-8')."</p>";
-        echo"<p>年齢</p>";
+        echo"<p>年齢:".htmlspecialchars($phone,ENT_QUOTES,'UTF-8')."</p>";
         echo"<p>電話番号:".htmlspecialchars($phone,ENT_QUOTES,'UTF-8')."</p>";
         echo"<p>メールアドレス:".htmlspecialchars($email,ENT_QUOTES,'UTF-8')."</p>";
         echo"<p>住所:".htmlspecialchars($address,ENT_QUOTES,'UTF-8')."</p>";
