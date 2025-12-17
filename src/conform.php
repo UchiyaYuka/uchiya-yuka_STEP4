@@ -17,6 +17,11 @@
     $address = $_POST["address"] ?? '';
     $question = $_POST["question"] ?? '';  
     $gender = $_POST["gender"] ?? '';
+    $genderList = [
+        'male' => '男性',
+        'female' => '女性',
+        'notanswer' => '回答しない',
+    ];
     
 
     if(!preg_match('/^[a-zA-Zぁ-んァ-ヶー一-龠\s]+$/u',$name)){
@@ -37,11 +42,9 @@
         echo"<p>メールアドレス:".htmlspecialchars($email,ENT_QUOTES,'UTF-8')."</p>";
         echo"<p>住所:".htmlspecialchars($address,ENT_QUOTES,'UTF-8')."</p>";
         echo"<p>質問:".nl2br(htmlspecialchars($question,ENT_QUOTES,'UTF-8'))."</p>";
-        echo"<p>性別:".htmlspecialchars($gender,ENT_QUOTES,'UTF-8')."</p>";
+        echo"<p>性別:".$genderList[$gender](htmlspecialchars($question,ENT_QUOTES,'UTF-8'))."</p>";
+        }
     }
-}else{
-    echo "<p>データが送信されていません</p>";
-}
     ?>
 </body>
 </html>
